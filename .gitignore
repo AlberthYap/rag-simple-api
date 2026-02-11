@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+
+# Env files
+.env*
+.env.*
+
+# Keep .env.example
+!.env.example
